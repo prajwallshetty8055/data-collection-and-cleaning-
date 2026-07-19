@@ -1,0 +1,155 @@
+EmpID,Name,Age,City,Salary,Department,JoinDate,Email,Phone,Experience,Status
+43,Divya Kapoor,55.0,Ahmedabad,73950.0, IT,2018-01-23,,9749065511,12.0, Active
+94,Nikhil Sharma,35.0,Bangalore ,,HR,2021/4/6,,9213113040,4.0, Active
+132,Lalit Agarwal,46.0,delhi,133215.0,,2022/10/10,lalit.agarwal@company.com,9852708183,19.0,ON LEAVE
+25,Sandeep Patel,41.0,hyderabad,135701.0,operations,2023-02-28,sandeep.patel@company.com,9923573584,20.0,on leave
+111,Rahul Reddy,31.0,NOIDA,34413.0,,2024/10/1,rahul.reddy@company.com,9617580617,7.0,Active
+63,Amit Pillai,54.0,HYDERABAD,59761.0,OPERATIONS ,18-03-2024,amit.pillai@company.com,9312595007,19.0,ON LEAVE
+130,Anjali Mishra,31.0,gurgaon,98650.0,IT,2022/12/19,,0000000000,4.0,inactive
+42,Swapna Srivastava,,Mumbai ,67605.0,I.T,2022-11-10,swapna.srivastava@company.com,9782942040,1.0, Active
+143,Varun Mishra,59.0,,74105.0,Operations,26/9/2020,varun.mishra@company.com,9649311447,9.0,on leave
+128,Karan Srivastava,30.0,DELHI,69225.0,marketing,16/2/2023,karan.srivastava@company.com,9154109398,15.0, Active
+122,Rajesh Desai,35.0,HYDERABAD,-50000.0,Operations,03-10-2018,Rajesh@,9439539849,6.0,Left
+9,Aditya Yadav,36.0, Bangalore,50000000.0,Operations,2024-02-23,aditya.yadav@company.com,9558139947,6.0,ACTIVE 
+138,Himanshu Rao,30.0,BANGALORE,118341.0,,2020-02-04,himanshu.rao@company.com,9281497539,5.0,inactive
+125,Anjali Kapoor,57.0,MUMBAI,113997.0,Support,21-01-2015,anjali.kapoor@company.com,123,4.0,Inactive
+38,Geeta Bhat,26.0,Mumbai ,44853.0,sales,,geeta.bhat@company.com,9134899157,13.0,on leave
+129,Neha Verma,28.0,MUMBAI,84158.0,HR,,neha.verma@company.com,9086377757,9.0,on leave
+140,Mohan Reddy,49.0, Bangalore,26370.0,HR ,,,9372402333,6.0,on leave
+146,Sneha Gupta,150.0,Jaipur,129358.0,it,09/15/2015,sneha.gupta@company.com,9454548043,15.0,ACTIVE 
+14,Amit Reddy,-5.0,,30484.0,SALES ,10-12-2021,amit.reddy@company.com,9813485136,14.0, Active
+120,Siddharth Iyer,,,69789.0,qa,,siddharth.iyer@company.com,9490583030,15.0, Active
+29,Sakshi Verma,,hyderabad,83118.0,I.T ,,sakshi.verma@company.com,9885441085,18.0,inactive
+32,Pavan Singh,150.0,Hyderabad,68559.0,I.T,1/2/2017,pavan.singh@company.com,9548528774,11.0, Active
+34,Mohan Yadav,36.0,Mumbai,83215.0, Sales,17-03-2019,mohan.yadav@company.com,invalid,20.0,ACTIVE 
+92,Rahul Pillai,0.0,Bangalore,138037.0,HR,,rahul.pillai@company.com,9979377755,17.0,Active
+64,Sneha Verma,34.0,Jaipur,67375.0,HR ,2015/2/21,sneha.verma@company.com,9599490620,9.0,on leave
+115,Vikram Yadav,,HYDERABAD,85243.0,it,04/25/2016,vikram.yadav@company.com,9283034678,,Inactive
+21,Pavan Reddy,,Ahmedabad,134748.0,HR ,2017-03-13,pavan.reddy@company.com,,2.0,ACTIVE 
+104,Sunita Reddy,25.0,,145205.0,Operations,2020/5/13,Sunita@test,9226799356,0.0,Active
+54,Vikas Chopra,56.0,Mumbai ,96958.0,qa,05-11-2022,vikas.chopra@company.com,9146797829,3.0,Inactive
+37,Harsh Patel,65.0,CHENNAI,117059.0,sales,2017-04-16,,9794160662,17.0, Active
+123,Rina Kapoor,0.0,delhi,34303.0,Support,27-04-2019,rina.kapoor@company.com,9058670478,15.0,ON LEAVE
+61,Aditya Bhat,200.0,Jaipur,65689.0,Operations,2017-02-14,aditya.bhat@company.com,,100.0,ACTIVE 
+5,Nisha Bhat,,CHENNAI,10000000.0,OPERATIONS ,21/12/2023,,9085375094,20.0,ACTIVE 
+88,Sandeep Yadav,37.0,,55137.0,I.T,2022/1/19,sandeep.yadav@company.com,9483094420,11.0, Active
+141,Manoj Pillai,200.0,Bangalore ,,QA,2024/4/5,,123,18.0,on leave
+30,Sandeep Reddy,,HYDERABAD,86459.0,IT,2017/5/12,Sandeep@test,9279403270,,ON LEAVE
+46,Riya Desai,53.0,Jaipur,122042.0,,07-11-2022,riya.desai@company.com,9245178074,18.0,on leave
+1,Sneha Mishra,,Bangalore ,74692.0,hr,03/05/2015,sneha.mishra@company.com,9190208442,999.0,ON LEAVE
+82,Vikas Kumar,25.0,BANGALORE,122796.0,Operations,2016/4/28,vikas.kumar@company.com,9775237559,15.0, Active
+139,Priya Pillai,60.0, Bangalore,83891.0, IT,4/10/2020,priya.pillai@company.com,9684722302,7.0,Left
+101,Mohan Rao,43.0,bangalore,134547.0,HR,2023-08-01,,123,11.0,active
+58,Isha Reddy,55.0,Mumbai,37319.0,,7/5/2024,isha.reddy@company.com,0000000000,5.0,ON LEAVE
+6,Siddharth Gupta,45.0,gurgaon,,it,10-09-2021,siddharth.gupta@company.com,9526974510,3.0,ACTIVE 
+17,Sneha Patel,, Bangalore,131432.0,SALES ,22-06-2021,,,7.0,Active
+89,Rahul Sharma,45.0,bangalore,105499.0, IT,2016/7/16,rahul.sharma@company.com,9395925242,0.0,Active
+73,Rahul Bhat,,,47682.0,OPERATIONS ,06/19/2020,rahul.bhat@company.com,invalid,8.0,Left
+36,Amit Kumar,27.0,HYDERABAD,50000000.0,marketing,05-07-2016,amit.kumar@company.com,9613026097,13.0,ACTIVE 
+102,Rina Patel,44.0,,101135.0,HR,16-08-2022,,9930953637,11.0,active
+47,Mohan Chopra,26.0,Jaipur,142779.0,Support,08/11/2015,mohan.chopra@company.com,9851738244,5.0,Left
+150,Neha Nair,56.0,HYDERABAD,50000000.0,Support,,neha.nair@company.com,9463065105,10.0,Active
+83,Nisha Joshi,200.0,MUMBAI,90905.0,Operations,2015/8/17,nisha.joshi@company.com,9619469877,1.0,Active
+136,Gautam Bhat,36.0,Jaipur,97502.0,,07-12-2016,,9441791045,,Left
+126,Priya Srivastava,57.0,,10000000.0,,2023-05-22,priya.srivastava@company.com,9935797493,6.0, Active
+60,Anu Reddy,58.0,Hyderabad,50907.0,,07-12-2023,anu.reddy@company.com,9923831041,,on leave
+20,Padma Nair,60.0,,72331.0,,2017-05-14,padma.nair@company.com,9826234083,20.0,Inactive
+39,Deepika Kumar,31.0, Bangalore,86311.0,I.T ,2022-06-12,deepika.kumar@company.com,9980739575,,Active
+90,Priyanka Nair,44.0,,42217.0,Support,14-06-2023,priyanka.nair@company.com,9346330669,3.0,Active
+24,Amit Pillai,35.0, Bangalore,118575.0,,10/13/2022,amit.pillai@company.com,9121718638,,ACTIVE 
+10,Mohan Singh,38.0,Mumbai,34064.0,I.T ,2023-10-11,Mohan@gmial,9542570919,14.0,inactive
+91,Rahul Desai,200.0,Ahmedabad,,,,rahul.desai@company.com,9646099922,11.0,Active
+96,Priyanka Kumar,,Kolkata,30832.0,QA,2023-12-28,priyanka.kumar@company.com,9930959948,13.0,Inactive
+87,Aditya Chopra,32.0,Hyderabad,57566.0,hr,9/6/2022,aditya.chopra@company.com,9788467809,8.0,active
+75,Priyanka Sharma,24.0,Bangalore,,SALES ,26-02-2017,priyanka.sharma@company.com,,5.0,active
+66,Ashok Patel,26.0,lucknow,82320.0,Support,15-12-2015,ashok.patel@company.com,,1.0,Active
+135,Shreya Nair,38.0,Jaipur,999999.0,Support,10/1/2016,shreya.nair@company.com,9517882596,18.0,inactive
+108,Mohan Sharma,36.0,BANGALORE,147632.0,,,mohan.sharma@company.com,9850164435,9.0,Active
+22,Gautam Mishra,46.0,BANGALORE,99574.0,Marketing,,gautam.mishra@company.com,9898826786,-5.0,Inactive
+12,Shreya Yadav,200.0,BANGALORE,79533.0,it,06-11-2022,,9836045911,14.0, Active
+68,Sunita Bhat,-5.0,Bangalore,142846.0,operations,2016-05-20,sunita.bhat@company.com,9127807070,7.0,active
+109,Sandeep Iyer,65.0,MUMBAI,29901.0,HR,2016-11-23,sandeep.iyer@company.com,9019167340,2.0,ACTIVE 
+137,Nisha Reddy,,Mumbai ,109174.0,QA,,nisha.reddy@company.com,9030637810,7.0,ON LEAVE
+80,Rohan Pillai,48.0,bangalore,111697.0,,21-03-2019,rohan.pillai@company.com,9010337173,20.0,active
+147,Varun Srivastava,65.0,gurgaon,123619.0,HR,2015-03-24,varun.srivastava@company.com,,17.0, Active
+45,Geeta Yadav,,gurgaon,38931.0,sales,14-11-2019,geeta.yadav@company.com,9788317971,20.0,ON LEAVE
+52,Vikas Yadav,63.0,Mumbai ,,FINANCE,,,invalid,14.0,inactive
+116,Sunita Joshi,25.0,hyderabad,61591.0,I.T ,05-11-2019,sunita.joshi@company.com,9062266561,6.0, Active
+23,Varun Nair,49.0,,47302.0,OPERATIONS ,19-08-2016,varun.nair@company.com,9520013425,2.0,ON LEAVE
+13,Varun Desai,,Pune,93250.0,I.T,26/7/2021,varun.desai@company.com,9530649094,6.0, Active
+134,Sanjay Pillai,46.0,,41545.0, IT,15/7/2024,sanjay.pillai@company.com,9117177696,17.0, Active
+57,Pavan Reddy,,,139723.0,qa,7/2/2024,Pavan@test,9883533152,0.0,Active
+51,Sakshi Reddy,51.0,mumbai,34678.0,it,13-08-2016,sakshi.reddy@company.com,0000000000,4.0,ACTIVE 
+26,Suresh Sharma,51.0,gurgaon,98750.0,Product,2020-04-06,suresh.sharma@company.com,9699026359,19.0,active
+133,Neha Desai,,CHENNAI,71490.0,marketing,3/12/2021,Neha@test,9968875989,,Active
+118,Kavya Nair,38.0,Pune,34493.0,FINANCE,06/05/2022,kavya.nair@company.com,9619662855,20.0,Inactive
+44,Sunita Agarwal,64.0,mumbai,137830.0, IT,05-06-2021,sunita.agarwal@company.com,9192804564,-5.0,inactive
+2,Karan Singh,,Bangalore,87511.0,it,26/9/2020,karan.singh@company.com,9511684176,16.0,Left
+72,Pooja Pillai,, Bangalore,100784.0,Support,,pooja.pillai@company.com,0000000000,20.0,active
+55,Anjali Patel,40.0,,123272.0,,2020-07-25,anjali.patel@company.com,9371338219,, Active
+105,Divya Rao,27.0,,90619.0,HR ,14/10/2023,divya.rao@company.com,-1234567890,1.0,on leave
+15,Siddharth Reddy,47.0,Hyderabad,,it,2022-12-24,siddharth.reddy@company.com,9069731087,6.0,Left
+7,Rina Chopra,51.0,DELHI,119389.0,Support,2021/1/6,rina.chopra@company.com,9183210098,18.0,inactive
+81,Rina Kapoor,37.0,Jaipur,81911.0,qa,2017/2/12,rina.kapoor@company.com,9352664926,,ON LEAVE
+27,Nikhil Yadav,65.0,Chennai,140291.0,operations,21/10/2020,nikhil.yadav@company.com,9733683452,1.0,on leave
+71,Rajesh Kapoor,,,142189.0, IT,2016/12/5,,9391816087,15.0,Inactive
+119,Anjali Gupta,200.0,lucknow,66401.0,operations,17-03-2016,anjali.gupta@company.com,,20.0, Active
+31,Manoj Bhat,34.0,MUMBAI,89002.0,I.T,02/07/2021,,9118777723,14.0,Left
+144,Pooja Kapoor,,,96063.0,Product,11/04/2021,,9462089002,1.0,Inactive
+16,Sneha Kumar,28.0,delhi,51994.0,Sales,2022-03-28,sneha.kumar@company.com,0000000000,12.0,Active
+19,Manoj Sharma,0.0,HYDERABAD,122724.0,Finance,04/07/2016,manoj.sharma@company.com,9831925230,0.0,ACTIVE 
+78,Ashish Desai,48.0,Hyderabad,117714.0,Operations,2020/6/12,ashish.desai@company.com,9498400986,18.0,ACTIVE 
+23,Varun Nair,49.0,,47302.0,OPERATIONS ,19-08-2016,varun.nair@company.com,9520013425,2.0,ON LEAVE
+11,Shreya Kapoor,39.0,bangalore,999999.0, IT,18-08-2015,shreya.kapoor@company.com,9072197343,19.0,Inactive
+59,Priya Chopra,53.0,Pune,43594.0,SALES ,2022-12-11,priya.chopra@company.com,9798638323,19.0,ON LEAVE
+113,Anu Kumar,59.0,Bangalore,40377.0,Product,,anu.kumar@company.com,9176345152,13.0,active
+76,Sakshi Yadav,33.0,BANGALORE,129105.0,QA,27/7/2024,sakshi.yadav@company.com,,,on leave
+65,Dheeraj Pillai,42.0,Ahmedabad,116563.0,Operations,2015-10-20,dheeraj.pillai@company.com,9719214366,5.0,ON LEAVE
+70,Varun Rao,54.0,MUMBAI,74442.0,,2018/2/7,varun.rao@company.com,9615053569,10.0,Active
+148,Vikram Agarwal,40.0,Mumbai,29391.0,OPERATIONS ,2021/12/10,vikram.agarwal@company.com,9912084489,4.0,Active
+4,Rajesh Joshi,54.0,bangalore,125163.0,SALES ,18/3/2017,rajesh.joshi@company.com,,100.0,Inactive
+41,Suresh Reddy,60.0,NOIDA,25490.0,hr,04/01/2015,suresh.reddy@company.com,9242474374,8.0,Left
+77,Meera Yadav,39.0,,94717.0,Finance,8/6/2020,meera.yadav@company.com,9033385976,15.0,ON LEAVE
+117,Riya Rao,,CHENNAI,75177.0,,6/12/2022,,9417877626,1.0,on leave
+35,Arjun Joshi,41.0,Mumbai,105380.0,HR,01/25/2024,arjun.joshi@company.com,0000000000,5.0,inactive
+28,Shreya Patel,0.0,Mumbai,131070.0,OPERATIONS ,6/11/2023,Shreya@test,9895692601,999.0,ON LEAVE
+95,Nikhil Patel,61.0,BANGALORE,110108.0,it,2022-12-24,nikhil.patel@company.com,9240177073,6.0,on leave
+86,Rohan Patel,200.0,hyderabad,82001.0,Finance,25/4/2024,rohan.patel@company.com,9517738919,18.0,Inactive
+98,Rohan Kapoor,,,32555.0,qa,06-09-2018,rohan.kapoor@company.com,9997814293,10.0, Active
+103,Sunita Bhat,39.0,Hyderabad,80437.0,Support,,sunita.bhat@company.com,9952717307,12.0,ACTIVE 
+53,Ananya Patel,61.0,Ahmedabad,98579.0,Operations,06-05-2024,ananya.patel@company.com,invalid,12.0, Active
+93,Himanshu Yadav,24.0,lucknow,999999.0,qa,02/25/2018,himanshu.yadav@company.com,9595559850,19.0,Inactive
+100,Ashok Srivastava,,gurgaon,96466.0,OPERATIONS ,07/12/2022,ashok.srivastava@company.com,,17.0, Active
+106,Priyanka Joshi,,,140236.0,I.T ,,priyanka.joshi@company.com,9471783040,2.0,Active
+8,Isha Mishra,42.0,bangalore,-10000.0,IT,2024/4/3,isha.mishra@company.com,9828179252,12.0,Active
+49,Sanjay Reddy,999.0,delhi,121403.0,qa,4/4/2024,Sanjay@,9129149058,7.0,on leave
+62,Lalit Kumar,59.0,Kolkata,93265.0,OPERATIONS ,,lalit.kumar@company.com,9521442753,17.0, Active
+121,Suresh Joshi,,,40353.0,IT,06-11-2023,suresh.joshi@company.com,9715082105,15.0,Left
+142,Anjali Verma,57.0,hyderabad,112810.0,QA,19-09-2016,anjali.verma@company.com,,13.0,Active
+131,Dheeraj Kumar,, Bangalore,122600.0,Support,2024/9/15,dheeraj.kumar@company.com,123,15.0,ON LEAVE
+13,Varun Desai,,Pune,93250.0,I.T,26/7/2021,varun.desai@company.com,9530649094,6.0, Active
+40,Lavanya Joshi,46.0,MUMBAI,52130.0, IT,24/4/2023,lavanya.joshi@company.com,9681749878,0.0, Active
+85,Sakshi Sharma,34.0,Delhi,39104.0,marketing,20/8/2021,sakshi.sharma@company.com,,7.0,Inactive
+3,Priyanka Pillai,53.0,hyderabad,999999.0,I.T,03/11/2019,priyanka.pillai@company.com,9512188862,20.0,inactive
+56,Priyanka Iyer,30.0,Delhi,55853.0,qa,2017/1/10,priyanka.iyer@company.com,9451904553,1.0, Active
+50,Vikram Reddy,39.0,Delhi,114308.0,HR ,04/17/2016,,,16.0,on leave
+69,Lalit Bhat,42.0,DELHI,10000000.0,FINANCE,11/6/2023,lalit.bhat@company.com,9265760169,14.0,on leave
+145,Lalit Srivastava,34.0,delhi,70338.0, IT,24-02-2016,lalit.srivastava@company.com,9098291199,,ON LEAVE
+79,Lalit Agarwal,,lucknow,126975.0,Operations,2016/5/11,lalit.agarwal@company.com,9458091300,,Inactive
+149,Shreya Gupta,54.0,MUMBAI,55329.0,,13/5/2024,shreya.gupta@company.com,,20.0,Left
+112,Ananya Chopra,,Hyderabad,86053.0,OPERATIONS ,13/9/2018,ananya.chopra@company.com,9711036542,0.0,Inactive
+33,Gautam Singh,35.0,NOIDA,65914.0,Sales,16/6/2022,gautam.singh@company.com,9197416502,3.0,inactive
+74,Arjun Verma,30.0,delhi,79186.0, Sales,2023/9/27,arjun.verma@company.com,9842432911,,inactive
+48,Neha Verma,59.0,bangalore,69782.0,QA,,neha.verma@company.com,9222805733,8.0, Active
+20,Padma Nair,60.0,,72331.0,,2017-05-14,padma.nair@company.com,9826234083,20.0,Inactive
+114,Kavya Iyer,0.0,lucknow,131142.0,Marketing,2016/4/20,kavya.iyer@company.com,9794977171,10.0,ACTIVE 
+97,Ashok Gupta,,Bangalore ,128628.0, IT,10/22/2016,ashok.gupta@company.com,invalid,12.0,ON LEAVE
+58,Isha Reddy,55.0,Mumbai,37319.0,,7/5/2024,isha.reddy@company.com,0000000000,5.0,ON LEAVE
+124,Rajesh Agarwal,200.0,lucknow,52266.0,it,,,9816946334,9.0, Active
+107,Priyanka Desai,62.0,,36296.0,SALES ,4/2/2021,priyanka.desai@company.com,9332041300,19.0,active
+84,Priyanka Kumar,28.0,CHENNAI,,sales,2016-08-11,priyanka.kumar@company.com,9141321537,100.0,ACTIVE 
+18,Sneha Pillai,,Delhi,25105.0,marketing,2023/5/14,sneha.pillai@company.com,9948833062,0.0,inactive
+99,Siddharth Desai,30.0,,35648.0,,4/9/2017,siddharth.desai@company.com,9016463246,,inactive
+67,Swapna Iyer,24.0,MUMBAI,49131.0, IT,09/04/2018,Swapna@invalid,,4.0,ON LEAVE
+127,Varun Kumar,65.0,Chennai,38325.0,,6/1/2023,varun.kumar@company.com,,14.0,active
+110,Priyanka Chopra,23.0,Chennai,147733.0,Operations,1/7/2021,priyanka.chopra@company.com,,16.0,inactive

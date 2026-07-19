@@ -1,0 +1,44 @@
+EmpID,Name,Age,City,Salary,Department,JoinDate
+34,Priya Nair,29.0,Mumbai,58000,,
+31,Priya Nair,,Mumbai,32000,IT,2022-01-15
+14,Sneha Iyer,22.0,Delhi,15000000,IT,2022-01-15
+26,Priya Nair,45.0,mumbai,45000,Sales,2023/05/20
+13,Vikram Singh,31.0,Mumbai,72000,Marketing,2022-01-15
+1,Priya Nair,22.0,mumbai,45000,sales,2023/05/20
+10,Karan Mehta,25.0,Mumbai,32000,IT ,15-06-2021
+4,Arjun Reddy,120.0,Mumbai,-2000,HR,15-06-2021
+32,Isha Kapoor,29.0,Mumbai,45000,Sales,2022-01-15
+29,Karan Mehta,29.0,,45000,HR,2023/05/20
+5,Aarav Sharma,28.0,,72000,IT,2023/05/20
+36,Vikram Singh,,bangalore,32000,,
+8,Arjun Reddy,25.0,,32000,HR,15-06-2021
+38,Priya Nair,22.0,,72000,Marketing,2022-01-15
+23,Arjun Reddy,28.0,bangalore,58000,Marketing,2024-11-02
+30,Karan Mehta,120.0,Delhi,-2000,HR,
+19,Priya Nair,28.0,BANGALORE ,15000000,HR,2022-01-15
+12,Karan Mehta,25.0,BANGALORE ,45000,sales,
+20,Vikram Singh,120.0,Chennai,58000,HR,2022-01-15
+17,Arjun Reddy,31.0,,15000000,IT,2023/05/20
+9,Isha Kapoor,45.0,Mumbai,32000,Sales,2023/05/20
+8,Arjun Reddy,25.0,,32000,HR,15-06-2021
+11,Divya Menon,45.0,BANGALORE ,72000,IT,2023/05/20
+24,Isha Kapoor,,BANGALORE ,72000,Marketing,2023/05/20
+16,Rohan Gupta,31.0,BANGALORE ,45000,,2024-11-02
+2,Priya Nair,29.0,bangalore,15000000,Sales,2022-01-15
+27,Isha Kapoor,25.0,bangalore,-2000,Marketing,2022-01-15
+25,Arjun Reddy,29.0,Bangalore,72000,IT ,2022-01-15
+21,Priya Nair,29.0,mumbai,72000,Sales,15-06-2021
+4,Arjun Reddy,120.0,Mumbai,-2000,HR,15-06-2021
+18,Rohan Gupta,29.0,Chennai,32000,Marketing,2022-01-15
+3,Priya Nair,,Mumbai,25000,HR,2023/05/20
+39,Sneha Iyer,,Mumbai,-2000,sales,
+35,Sneha Iyer,29.0,BANGALORE ,-2000,sales,
+28,Arjun Reddy,28.0,BANGALORE ,-2000,HR,2023/05/20
+40,Rohan Gupta,31.0,Chennai,45000,Marketing,2022-01-15
+16,Rohan Gupta,31.0,BANGALORE ,45000,,2024-11-02
+37,Ananya Rao,120.0,,-2000,Marketing,2022-01-15
+6,Sneha Iyer,45.0,bangalore,32000,IT ,2022-01-15
+33,Aarav Sharma,,bangalore,25000,Marketing,15-06-2021
+7,Ananya Rao,45.0,mumbai,25000,,
+15,Sneha Iyer,45.0,Mumbai,-2000,IT ,
+22,Vikram Singh,28.0,Chennai,25000,,15-06-2021
